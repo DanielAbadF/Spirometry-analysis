@@ -44,4 +44,3 @@ Massaroni et al. (2019).
 https://doi.org/10.3390/s19040908
 
 See [Literature Review](literature.md).
-
