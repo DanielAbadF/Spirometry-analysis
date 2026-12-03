@@ -1,24 +1,43 @@
 from pathlib import Path
 
+import matplotlib.pyplot as plt
+
 from src.io import load_signal
-from src.preprocessing import extract_envelope, bandpass_filter
-from src.visualization import plot_signal
+from src.preprocessing import preprocess
 
 
-path = Path("data/raw/P001/daniel_slow(2).wav")
+DATA_DIR = Path("data/daniel_day1")
 
-fs, signal = load_signal(path)
+recordings = {
+    "Normal": "1_daniel_reference.wav",
+    "Fast": "2_daniel_fast.wav",
+    "Slow": "3_daniel_slow.wav"
+}
 
-print(f"File: {path.name}")
-print(f"Sampling frequency: {fs} Hz")
-print(f"Duration: {len(signal) / fs:.2f} s")
 
-envelope_fs, envelope = extract_envelope(signal, fs)
-filtered = bandpass_filter(envelope, envelope_fs)
+def main():
+    fig, axes = plt.subplots(
+        3, 1, figsize=(12, 8), sharex=True
+    )
 
-print(f"Envelope sampling frequency: {envelope_fs} Hz")
-print(f"Envelope samples: {len(envelope)}")
+    for ax, (condition, filename) in zip(
+        axes, recordings.items()
+    ):
+        fs, samples = load_signal(DATA_DIR / filename)
+        time, envelope = preprocess(samples, fs)
 
-plot_signal(signal[:5 * fs], fs, "Original signal (first 5 s)")
-plot_signal(envelope, envelope_fs, "RMS envelope")
-plot_signal(filtered, envelope_fs, "Filtered envelope")
+        ax.plot(time, envelope)
+        ax.set_title(condition)
+        ax.set_ylabel("Normalized RMS")
+        ax.set_xlim(0, 30)
+        ax.grid(alpha=0.3)
+
+    axes[-1].set_xlabel("Time (s)")
+
+    fig.suptitle("Respiratory signal envelopes")
+    plt.tight_layout()
+    plt.show()
+
+
+if __name__ == "__main__":
+    main()
