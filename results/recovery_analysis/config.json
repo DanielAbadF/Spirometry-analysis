@@ -1,0 +1,12 @@
+{
+  "window_s": 30,
+  "step_s": 5,
+  "baseline": "original global Robust, same participant/session/date",
+  "local_rr": "unchanged Robust internal window estimator",
+  "time_origin": "WAV start, unknown delay from exercise end",
+  "auc": "positive deviations at window centers, complete series only",
+  "slope": "descriptive OLS over valid window centers",
+  "method_disagreement": "max/min > 1.2 among three finite estimates",
+  "n_recordings": 20,
+  "n_matched_baselines": 16
+}

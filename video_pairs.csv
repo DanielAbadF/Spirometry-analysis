@@ -1,0 +1,31 @@
+file_path,video_path,roi_x,roi_y,roi_w,roi_h,flow_start_s,flow_end_s,video_offset_s,audio_start_s,audio_end_s,verified,roi_restarts
+daniel_day1/1_daniel_reference.wav,daniel_day1/3_daniel_slow.mp4,126.000000000,546.000000000,196.000000000,233.000000000,,,,,,0,[]
+daniel_day1/2_daniel_fast.wav,daniel_day1/2_daniel_fast.mp4,80.000000000,398.000000000,351.000000000,333.000000000,,,,,,0,[]
+daniel_day1/3_daniel_slow.wav,daniel_day1/1_daniel_reference.mp4,196.000000000,604.000000000,211.000000000,175.000000000,,,,,,0,[]
+daniel_day1/5_daniel_recovery.wav,daniel_day1/5_daniel_recovery.mp4,63.000000000,408.000000000,309.000000000,256.000000000,,,,,,0,[]
+daniel_day1/6_daniel_plank_exercise2.wav,daniel_day1/6_daniel_plank_exercise2.mp4,91.000000000,363.000000000,369.000000000,344.000000000,,,1.989604000,80.698760610,184.484124027,0,"[{""start_s"": 5.0, ""roi"": [113, 534, 231, 181]}, {""start_s"": 13.0, ""roi"": [140, 476, 184, 171]}]"
+daniel_day1/8_daniel_recovery_legs.wav,daniel_day1/8_daniel_recovery_legs.mp4,154.000000000,391.000000000,291.000000000,230.000000000,,,,,,0,"[{""start_s"": 36.0, ""roi"": [229, 498, 181, 153]}]"
+daniel_day1/9_daniel_full_recovery_legs.wav,daniel_day1/9_daniel_full_recovery_legs.mp4,146.000000000,357.000000000,300.000000000,286.000000000,,,0.165708000,0.034273854,90.921461636,1,[]
+daniel_day1/10_daniel_normal _final.wav,daniel_day1/10_daniel_normal_final.mp4,82.000000000,523.000000000,200.000000000,160.000000000,,,0.172208000,0.027774017,61.119205319,0,[]
+daniel_day2/11_daniel_reference2.wav,daniel_day2/11_daniel_reference2.mp4,138.000000000,656.000000000,164.000000000,123.000000000,,,0.143708000,0.056273780,61.247618332,0,[]
+daniel_day2/12_immediately_after_plank.wav,daniel_day2/12_immediately_after_plank.mp4,90.000000000,619.000000000,205.000000000,153.000000000,,,0.368104000,93.018769210,177.606850148,0,[]
+daniel_day2/13_daniel_recovery_after_plank.wav,daniel_day2/13_daniel_revovery_after_plank.mp4,162.000000000,531.000000000,190.000000000,165.000000000,,,,,,0,[]
+daniel_day2/14_daniel_immediately_after_legs.wav,daniel_day2/14_daniel_immediately_after_legs.mp4,134.000000000,623.000000000,200.000000000,152.000000000,,,0.378708000,128.303393515,180.996040359,0,[]
+daniel_day2/15_daniel_recovery_after_legs2.wav,daniel_day2/15_daniel_recovery_after_legs2.mp4,142.000000000,635.000000000,169.000000000,145.000000000,,,1.177000000,0.022841297,60.914259614,1,[]
+daniel_day3/11_daniel_after_running.wav,daniel_day3/11_daniel_after_running.mp4,130.000000000,602.000000000,208.000000000,179.000000000,,,0.340396000,68.849884717,182.833836706,0,[]
+daniel_day3/12_daniel_recovery_after_running.wav,daniel_day3/12_daniel_recovery_after_running.mp4,53.000000000,577.000000000,254.000000000,205.000000000,,,,,,0,[]
+teni_day1/1_teni_normal.wav,teni_day1/1_teni_normal.mp4,108.000000000,431.000000000,114.000000000,64.000000000,,,0.672396000,0.027514873,65.718191106,0,"[{""start_s"": 70.0, ""roi"": [202, 458, 118, 113]}]"
+teni_day1/2_teni_fast.wav,teni_day1/2_teni_fast.mp4,99.000000000,518.000000000,147.000000000,67.000000000,,,,,,0,"[{""start_s"": 65.0, ""roi"": [88, 519, 148, 196]}]"
+teni_day1/3_teni_slow.wav,teni_day1/3_teni_slow.mp4,153.000000000,483.000000000,120.000000000,166.000000000,,,0.501292000,12.596876996,91.485768809,0,"[{""start_s"": 13.0, ""roi"": [168, 415, 133, 144]}]"
+teni_day1/4_teni_after_leg_exercise.wav,teni_day1/4_teni_after_leg_exercise.mp4,142.000000000,620.000000000,140.000000000,72.000000000,,,4.435104000,14.662215699,161.441518408,0,"[{""start_s"": 9.0, ""roi"": [170, 533, 129, 56]}, {""start_s"": 19.0, ""roi"": [217, 396, 95, 163]}]"
+teni_day1/5_teni_recovery_after_leg_exercise.wav,teni_day1/5_teni_recovery_after_leg_exercise.mp4,150.000000000,408.000000000,116.000000000,235.000000000,,,,,,0,"[{""start_s"": 53.0, ""roi"": [143, 352, 87, 173]}]"
+teni_day1/6_teni_after_pushup.wav,teni_day1/6_teni_after_pushup.mp4,198.000000000,523.000000000,124.000000000,127.000000000,,,0.348896000,77.740133026,181.925462354,0,"[{""start_s"": 7.0, ""roi"": [171, 450, 144, 172]}, {""start_s"": 71.0, ""roi"": [173, 442, 121, 131]}, {""start_s"": 78.0, ""roi"": [174, 396, 129, 176]}]"
+teni_day1/7_teni_recovery_after_push_up.wav,teni_day1/7_teni_recovery_after_push_up.mp4,193.000000000,354.000000000,137.000000000,181.000000000,,,0.673292000,0.026619367,60.918018327,0,[]
+teni_day1/8_teni_after_running.wav,teni_day1/8_teni_after_running.mp4,168.000000000,395.000000000,158.000000000,165.000000000,,,,,,0,"[{""start_s"": 6.0, ""roi"": [191, 423, 124, 149]}]"
+teni_day1/9_teni_recovery_after_running.wav,teni_day1/9_teni_recovery_after_running.mp4,193.000000000,463.000000000,137.000000000,132.000000000,,,,,,0,[]
+teni_day1/10_teni_normal_final.wav,teni_day1/10_teni_normal_final.mp4,114.000000000,397.000000000,169.000000000,258.000000000,,,,,,0,"[{""start_s"": 5.0, ""roi"": [125, 387, 172, 242]}]"
+teni_day2/1_teni_reference_day2.wav,teni_day2/1_teni_reference_day2.mp4,186.000000000,507.000000000,119.000000000,166.000000000,,,,,,0,"[{""start_s"": 9.0, ""roi"": [185, 423, 188, 256]}]"
+teni_day2/2_teni_full_recovery_plank_day2.wav,teni_day2/2_teni_full_recovery_plank_day2.mp4,165.000000000,290.000000000,78.000000000,142.000000000,,,,,,0,"[{""start_s"": 9.0, ""roi"": [138, 315, 91, 124]}, {""start_s"": 108.0, ""roi"": [198, 303, 88, 127]}, {""start_s"": 138.0, ""roi"": [120, 296, 86, 109]}]"
+teni_day2/3_teni_after_recovery_plank_day2.wav,teni_day2/3_teni_after_recovery_plank_day2.mp4,114.000000000,331.000000000,96.000000000,133.000000000,,,,,,0,"[{""start_s"": 20.0, ""roi"": [142, 307, 83, 140]}, {""start_s"": 68.0, ""roi"": [133, 336, 94, 150]}]"
+teni_day2/4_teni_full_recovery_after_legs_day2.wav,teni_day2/4_teni_full_recovery_after_legs_day2.mp4,152.000000000,318.000000000,110.000000000,187.000000000,,,0.282896000,45.110726949,140.897229427,0,"[{""start_s"": 5.0, ""roi"": [143, 374, 143, 150]}, {""start_s"": 10.0, ""roi"": [139, 349, 113, 148]}]"
+teni_day2/5_teni_after_recovery_legs_day2.wav,teni_day2/5_teni_after_recovery_legs_day2.mp4,149.000000000,331.000000000,155.000000000,161.000000000,,,,,,0,"[{""start_s"": 46.0, ""roi"": [126, 295, 152, 180]}]"

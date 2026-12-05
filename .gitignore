@@ -227,3 +227,17 @@ __marimo__/
 .venv/
 __pycache__/
 *.pyc
+
+# Local experimental transfers, backups and private previews
+*.zip
+/video_pairs_backup.csv
+/video_pairs_before_*.csv
+/video_pairs_candidates.csv
+*_roi_preview.jpg
+/results/noise_analysis_test/
+/results/recovery_analysis_test/
+# Do not add new raw participant recordings or local paper copies by default.
+# Existing tracked files are NOT removed by these rules.
+/data/**/*.wav
+/data/**/*.WAV
+/docs/papers/*.pdf

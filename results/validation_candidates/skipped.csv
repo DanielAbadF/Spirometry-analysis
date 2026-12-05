@@ -1,0 +1,17 @@
+file_path,reason
+daniel_day1/1_daniel_reference.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+daniel_day1/2_daniel_fast.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+daniel_day1/3_daniel_slow.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+daniel_day1/5_daniel_recovery.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+daniel_day1/8_daniel_recovery_legs.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+daniel_day2/13_daniel_recovery_after_plank.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+daniel_day3/12_daniel_recovery_after_running.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+teni_day1/2_teni_fast.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+teni_day1/5_teni_recovery_after_leg_exercise.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+teni_day1/8_teni_after_running.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+teni_day1/9_teni_recovery_after_running.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+teni_day1/10_teni_normal_final.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+teni_day2/1_teni_reference_day2.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+teni_day2/2_teni_full_recovery_plank_day2.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+teni_day2/3_teni_after_recovery_plank_day2.wav,Specify a synchronized audio interval of at least 30 s and a video offset
+teni_day2/5_teni_after_recovery_legs_day2.wav,Specify a synchronized audio interval of at least 30 s and a video offset

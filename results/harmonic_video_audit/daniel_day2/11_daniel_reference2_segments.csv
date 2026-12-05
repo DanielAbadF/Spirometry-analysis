@@ -1,0 +1,2 @@
+start_s,end_s,observed_seconds,new_events,old_events,valid_periods,new_rr,old_rr,primary_hz,lower_hz,half_support,active_quadrants,half_power_ratio,half_concentration,half_evidence,harmonic_candidate,chosen_hz,concentration,local_rates,local_support,projection_fraction
+0.29995766937669377,61.29135044263776,61.09137866305329,22,23,21,22.87074072064918,23.532732282124556,0.39380556678367806,,0,4,,,False,False,0.39380556678367806,0.13502362713877028,"[24.003386927767046, 17.50246963483014, 19.00268131781558, 19.00268131781558]",0.75,0.4176329630399259

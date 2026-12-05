@@ -1,0 +1,8 @@
+file_path,video_path,quality,flow_rr,intensity_rr,intensity_concentration,quadrant_support,difference,absolute_difference
+daniel_day1/6_daniel_plank_exercise2.wav,daniel_day1/6_daniel_plank_exercise2.mp4,visual_consensus,18.92433317008892,18.00253502458837,0.5548305967136572,4,0.9217981455005528,0.9217981455005528
+daniel_day1/9_daniel_full_recovery_legs.wav,daniel_day1/9_daniel_full_recovery_legs.mp4,manual_saved,16.766038237907544,17.00239272082993,0.4227504859138579,3,-0.23635448292238692,0.23635448292238692
+daniel_day2/14_daniel_immediately_after_legs.wav,daniel_day2/14_daniel_immediately_after_legs.mp4,visual_consensus,18.30320049110102,17.00236586333839,0.4157526192662515,3,1.3008346277626295,1.3008346277626295
+daniel_day2/15_daniel_recovery_after_legs2.wav,daniel_day2/15_daniel_recovery_after_legs2.mp4,manual_saved,24.13502007869113,21.00295271950527,0.3906129002604848,4,3.1320673591858608,3.1320673591858608
+daniel_day3/11_daniel_after_running.wav,daniel_day3/11_daniel_after_running.mp4,visual_consensus,18.45553047654025,17.00239047796359,0.4492238841842287,4,1.4531399985766598,1.4531399985766598
+teni_day1/1_teni_normal.wav,teni_day1/1_teni_normal.mp4,manual_reported,24.083677936200065,25.00354074778669,0.2444310255644609,4,-0.9198628115866256,0.9198628115866256
+teni_day1/3_teni_slow.wav,teni_day1/3_teni_slow.mp4,visual_consensus,14.327856243392857,14.00196776208821,0.7258970536116321,4,0.32588848130464676,0.32588848130464676

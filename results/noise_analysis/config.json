@@ -1,0 +1,16 @@
+{
+  "snr_db": [
+    20,
+    10,
+    5,
+    0,
+    -5
+  ],
+  "repeats": 20,
+  "seed": 42,
+  "noise": "Gaussian white noise, centered, exact realized SNR",
+  "signal_power": "variance of original mono full WAV",
+  "reference": "unverified video candidates; same validation intervals",
+  "n_recordings": 30,
+  "n_reference_recordings": 14
+}

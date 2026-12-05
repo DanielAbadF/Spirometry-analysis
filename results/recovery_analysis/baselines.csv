@@ -1,0 +1,5 @@
+baseline_file,baseline_rr,baseline_acf,baseline_welch,baseline_n_valid,baseline_n_windows,baseline_local_min,baseline_local_max
+daniel_day1/1_daniel_reference.wav,26.08695652173913,25.862068965517242,26.0,3,3,25.0,27.272727272727273
+daniel_day2/11_daniel_reference2.wav,20.81732616212063,50.0,24.0,2,3,19.736842105263158,21.8978102189781
+teni_day1/1_teni_normal.wav,24.193548387096776,24.390243902439025,48.0,5,5,23.62204724409449,24.793388429752067
+teni_day2/1_teni_reference_day2.wav,40.0,40.0,40.0,5,5,40.0,41.0958904109589
